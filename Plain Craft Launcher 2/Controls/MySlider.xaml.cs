@@ -1,4 +1,4 @@
-﻿using System.Windows;
+using System.Windows;
 using System.Windows.Input;
 using System.Windows.Media;
 using System.Windows.Shapes;
@@ -132,6 +132,9 @@ public partial class MySlider
     public event ChangeEventHandler? Change;
     public event PreviewChangeEventHandler? PreviewChange;
 
+    /// <summary>拖动结束（松手）时触发，适合做开销较大的提交操作。</summary>
+    public event EventHandler? DragCompleted;
+
     private void RefreshWidth(object sender, SizeChangedEventArgs? e)
     {
         if (e is not null)
@@ -183,6 +186,16 @@ public partial class MySlider
             ModAnimation.AaScaleTransform(ShapeDot, 1d - ((ScaleTransform)ShapeDot.RenderTransform).ScaleX, 200,
                 ease: new ModAnimation.AniEaseOutFluent()), "MySlider Scale " + Uuid);
         Popup.IsOpen = false;
+
+        // 通知监听者：拖动已结束，可以安全提交
+        try
+        {
+            DragCompleted?.Invoke(this, EventArgs.Empty);
+        }
+        catch
+        {
+            // 忽略监听者异常
+        }
     }
 
     public void RefreshPopup()

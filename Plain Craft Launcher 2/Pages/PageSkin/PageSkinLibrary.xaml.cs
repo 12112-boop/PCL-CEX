@@ -12,6 +12,11 @@ public partial class PageSkinLibrary : MyPageRight
 {
     private bool _webViewInitialized;
     private bool _webReady;
+    private int _selectedSource = 0; // 0 = LittleSkin, 1 = CUB
+    private static readonly string[] _urls = {
+        "https://littleskin.cn/skinlib",
+        "https://cub.mc12.top/skins/#/home"
+    };
 
     public PageSkinLibrary()
     {
@@ -82,12 +87,18 @@ public partial class PageSkinLibrary : MyPageRight
 
     private void NavigateToLittleskin()
     {
-        if (_webReady)
-            WebView.CoreWebView2.Navigate("https://littleskin.cn/skinlib");
+        if (_webReady && _urls.Length > _selectedSource)
+            WebView.CoreWebView2.Navigate(_urls[_selectedSource]);
     }
 
     public void Reload()
     {
+        NavigateToLittleskin();
+    }
+
+    private void ComboSource_SelectionChanged(object sender, System.Windows.Controls.SelectionChangedEventArgs e)
+    {
+        _selectedSource = ComboSource.SelectedIndex;
         NavigateToLittleskin();
     }
 
@@ -111,7 +122,8 @@ public partial class PageSkinLibrary : MyPageRight
 
     private void BtnOpen_Click(object sender, System.Windows.Input.MouseButtonEventArgs e)
     {
-        ModBase.OpenWebsite("https://littleskin.cn/skinlib");
+        if (_urls.Length > _selectedSource)
+            ModBase.OpenWebsite(_urls[_selectedSource]);
     }
 
     private async Task DownloadAndStoreSkinAsync(string url, string fileName)

@@ -325,6 +325,10 @@ public static partial class Config
             /// 启用自定义主题配色。启用后将使用下方的色相、饱和度、明度，而不受预设主题限制。
             /// </summary>
             [ConfigItem<bool>("UiCustomTheme", false, ConfigSource.Local)] public partial bool CustomThemeEnabled { get; set; }
+        /// <summary>
+        ///     自定义主题是否已通过口令解锁。解锁后持久有效，无需重复输入。
+        /// </summary>
+        [ConfigItem<bool>("UiCustomThemeUnlocked", false, ConfigSource.Local)] public partial bool CustomThemeUnlocked { get; set; }
 
             /// <summary>
             /// 自定义主题：色相 (H)，取值 0~360。

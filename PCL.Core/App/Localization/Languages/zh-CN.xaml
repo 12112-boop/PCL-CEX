@@ -81,6 +81,9 @@
     <sys:String x:Key="Common.Action.Forward">前进</sys:String>
     <sys:String x:Key="Skin.Library.OpenBrowser">用浏览器打开</sys:String>
     <sys:String x:Key="Skin.Library.OpenHint">内置浏览器内核较旧，小皮肤站可能拒绝服务。请点击"用浏览器打开"，使用系统默认浏览器（Chrome/Edge/Firefox）浏览皮肤库并下载皮肤，完成后在「我的皮肤」中导入并应用。</sys:String>
+    <sys:String x:Key="Skin.Library.SourceLabel">皮肤来源</sys:String>
+    <sys:String x:Key="Skin.Library.Source.LittleSkin">小皮肤（littleskin.cn）</sys:String>
+    <sys:String x:Key="Skin.Library.Source.Cub">CUB 皮肤（cub.mc12.top）</sys:String>
     <sys:String x:Key="Skin.Library.WebViewError">WebView2 初始化失败：{0}。请用默认浏览器打开小皮肤。</sys:String>
     <sys:String x:Key="Common.Action.Reset">重置</sys:String>
     <sys:String x:Key="Common.Action.Search">搜索</sys:String>
@@ -2576,6 +2579,9 @@
     <sys:String x:Key="Setup.About.SourceCode">查看源代码</sys:String>
     <sys:String x:Key="Setup.About.SponsorOriginalAuthor">赞助原作者</sys:String>
     <sys:String x:Key="Setup.About.Title">关于</sys:String>
+    <sys:String x:Key="Setup.About.Xuxixi.Info">PCL-CEX 的开发组织！</sys:String>
+    <sys:String x:Key="Setup.About.Xuxixi.Name">XUXIXI</sys:String>
+    <sys:String x:Key="Setup.About.Xuxixi.GitHubHome">GitHub 主页</sys:String>
     <sys:String x:Key="Setup.About.UpstreamLegal.CopyrightText">Copyright © 龙腾猫跃 2016. All Rights Reserved.&#xD;计算机软件著作权登记号：2020SR0875133&#xD;违法违规行为举报投诉邮箱：hexdragon@vip.qq.com&#xD;非 MINECRAFT 官方产品。未经 MOJANG 或 MICROSOFT 批准，也不与 MOJANG 或 MICROSOFT 关联。</sys:String>
     <sys:String x:Key="Setup.About.UpstreamLegal.OpenSource">开源代码</sys:String>
     <sys:String x:Key="Setup.About.UpstreamLegal.PrivacyText">本软件的 User Agent 中包含启动器的版本号，以统计各版本的用户数量。&#xD;除此之外，本软件不会向开发者上传任何其他信息。</sys:String>
@@ -2616,7 +2622,7 @@
 
     <sys:String x:Key="Setup.About.Legal.CommunityLobbyPrivacy">PCL-CEX 联机大厅隐私政策</sys:String>
     <sys:String x:Key="Setup.About.Legal.CommunitySource">PCL-CEX 开源代码</sys:String>
-    <sys:String x:Key="Setup.About.Legal.CopyrightText">Copyright © 2026 PCL Community &amp; 龙腾猫跃.&#xD;非 MINECRAFT 官方产品。未经 MOJANG 或 MICROSOFT 批准，也不与 MOJANG 或 MICROSOFT 关联。</sys:String>
+    <sys:String x:Key="Setup.About.Legal.CopyrightText">Copyright © 2026 XUXIXI &amp; 龙腾猫跃.&#xD;非 MINECRAFT 官方产品。未经 MOJANG 或 MICROSOFT 批准，也不与 MOJANG 或 MICROSOFT 关联。</sys:String>
     <sys:String x:Key="Setup.About.Legal.NatayarkTerms">Natayark OpenID 服务条款</sys:String>
     <sys:String x:Key="Setup.About.Legal.OtherInfo">其他信息</sys:String>
     <sys:String x:Key="Setup.About.Legal.PrivacyNotice">隐私说明</sys:String>
@@ -3289,13 +3295,6 @@
 <sys:String x:Key="Setup.Ui.Animation.Speed">动画速度</sys:String>
 <sys:String x:Key="Setup.Ui.Animation.Speed.ToolTip">调整界面动画的播放速度，拖动到最左侧可彻底关闭动画。</sys:String>
 <sys:String x:Key="Setup.Ui.Animation.Off">已关闭</sys:String>
-<!-- Setup.Ui.CustomTheme -->
-<sys:String x:Key="Setup.Ui.CustomTheme.Enable">启用自定义主题配色</sys:String>
-<sys:String x:Key="Setup.Ui.CustomTheme.Enable.ToolTip">启用后可自由设定主题色的色相、饱和度与明度，不再受预设配色限制。&#xA;开启自定义后，明暗两套预设配色将被自定义配色覆盖。</sys:String>
-<sys:String x:Key="Setup.Ui.CustomTheme.Hue">色相</sys:String>
-<sys:String x:Key="Setup.Ui.CustomTheme.Saturation">饱和度</sys:String>
-<sys:String x:Key="Setup.Ui.CustomTheme.Lightness">明度</sys:String>
-<sys:String x:Key="Setup.Ui.CustomTheme.Delta">背景渐变</sys:String>
 <!-- Setup.Ui.SecondWindow -->
 <sys:String x:Key="Setup.Ui.SecondWindow.Title">第二个窗口</sys:String>
 <sys:String x:Key="Setup.Ui.SecondWindow.TitleCurrent">第二个窗口（当前窗口）</sys:String>
@@ -3745,7 +3744,7 @@
     <sys:String x:Key="Update.Action">更新</sys:String>
     <sys:String x:Key="Update.Available">启动器有新版本可用（{0} -&gt; {1}）&#xA;是否立即更新？</sys:String>
     <sys:String x:Key="Update.Check.Failed">无法获取最新版本信息，请检查网络连接</sys:String>
-    <sys:String x:Key="Update.CommunityNotice.Body">你正在使用来自 PCL-Community 的 PCL-CEX，遇到问题请不要向原版仓库反馈！&#xA;PCL-Community 及其成员与龙腾猫跃无从属关系，且均不会为您的使用做担保。&#xA;&#xA;如果你是意外下载的 PCL-CEX，建议下载原版 PCL 使用。&#xA;如果你是意外下载的 PCL-CEX，建议下载原版 PCL 使用。&#xA;如果你是意外下载的 PCL-CEX，建议下载原版 PCL 使用。&#xA;&#xA;该版本与原版的特性区别：&#xA;- 主题切换：仅部分固定蓝色系主题，没有计划新增其它主题。&#xA;- 百宝箱：缺失部分原版中的内容（回声洞、千万别点）。&#xA;&#xA;此提示会在启动器更新后展示一次。</sys:String>
+    <sys:String x:Key="Update.CommunityNotice.Body">你正在使用来自 XUXIXI 的 PCL-CEX，遇到问题请不要向原版仓库反馈！&#xA;XUXIXI 及其成员与龙腾猫跃无从属关系，且均不会为您的使用做担保。&#xA;&#xA;如果你是意外下载的 PCL-CEX，建议下载原版 PCL 使用。&#xA;如果你是意外下载的 PCL-CEX，建议下载原版 PCL 使用。&#xA;如果你是意外下载的 PCL-CEX，建议下载原版 PCL 使用。&#xA;&#xA;该版本与原版的特性区别：&#xA;- 主题切换：仅部分固定蓝色系主题，没有计划新增其它主题。&#xA;- 百宝箱：缺失部分原版中的内容（回声洞、千万别点）。&#xA;&#xA;此提示会在启动器更新后展示一次。</sys:String>
     <sys:String x:Key="Update.CommunityNotice.Confirm">我知道了</sys:String>
     <sys:String x:Key="Update.CommunityNotice.Title">PCL-CEX 版本说明</sys:String>
     <sys:String x:Key="Update.Error.FetchFailed">获取启动器更新失败，请检查网络连接</sys:String>
@@ -3754,7 +3753,7 @@
     <sys:String x:Key="Update.Error.Sha256Mismatch">更新文件 SHA256 不正确，应该为 {0}，实际为 {1}</sys:String>
     <sys:String x:Key="Update.Error.UnableToGetUpdate">无法获取更新</sys:String>
     <sys:String x:Key="Update.Error.UpdateBlocked">更新失败</sys:String>
-    <sys:String x:Key="Update.Error.UpdateBlockedMessage">由于被 Windows 安全中心拦截，或者存在权限问题，导致 PCL-CEX 无法更新。&#xA;请将 PCL-CEX 所在文件夹加入白名单，或者手动用 {0}PCL\Plain Craft Launcher Community Edition.exe 替换当前文件！</sys:String>
+    <sys:String x:Key="Update.Error.UpdateBlockedMessage">由于被 Windows 安全中心拦截，或者存在权限问题，导致 PCL-CEX 无法更新。&#xA;请将 PCL-CEX 所在文件夹加入白名单，或者手动用 {0}PCL\Plain Craft Launcher CEX.exe 替换当前文件！</sys:String>
     <sys:String x:Key="Update.Service.PclCe">PCL-CEX 服务</sys:String>
     <sys:String x:Key="Update.Title">启动器更新</sys:String>
 
@@ -3807,4 +3806,25 @@
 
     <sys:String x:Key="Region.Feature.Restricted">Minecraft 下载、补全与整合包安装功能在你所在的国家或地区不可用。</sys:String>
     <sys:String x:Key="Region.Feature.Unknown">无法获取区域信息，暂时无法使用 Minecraft 下载、补全与整合包安装功能。</sys:String>
+
+    <!-- Setup.Ui.CustomTheme -->
+    <sys:String x:Key="Setup.Ui.CustomTheme.Title">自定义主题配色</sys:String>
+    <sys:String x:Key="Setup.Ui.CustomTheme.Enable">启用自定义配色</sys:String>
+    <sys:String x:Key="Setup.Ui.CustomTheme.Enable.ToolTip">开启后可自由调整色相、饱和度、明度与背景渐变，覆盖预设主题配色</sys:String>
+    <sys:String x:Key="Setup.Ui.CustomTheme.Preview">实时预览</sys:String>
+    <sys:String x:Key="Setup.Ui.CustomTheme.PreviewButton">启动游戏</sys:String>
+    <sys:String x:Key="Setup.Ui.CustomTheme.Hue">色相</sys:String>
+    <sys:String x:Key="Setup.Ui.CustomTheme.Saturation">饱和度</sys:String>
+    <sys:String x:Key="Setup.Ui.CustomTheme.Lightness">明度</sys:String>
+    <sys:String x:Key="Setup.Ui.CustomTheme.Delta">背景渐变</sys:String>
+    <sys:String x:Key="Setup.Ui.CustomTheme.Presets">快速预设</sys:String>
+    <sys:String x:Key="Setup.Ui.CustomTheme.Reset">恢复默认</sys:String>
+
+    <!-- Setup.Ui.CustomTheme.Lock -->
+    <sys:String x:Key="Setup.Ui.CustomTheme.Lock.Title">功能已上锁</sys:String>
+    <sys:String x:Key="Setup.Ui.CustomTheme.Lock.Desc">自定义主题配色需要口令才能开启。口令由启动器提供者分发，输入正确的口令后本功能会永久解锁。</sys:String>
+    <sys:String x:Key="Setup.Ui.CustomTheme.Lock.Placeholder">输入解锁口令…</sys:String>
+    <sys:String x:Key="Setup.Ui.CustomTheme.Lock.Unlock">解锁</sys:String>
+    <sys:String x:Key="Setup.Ui.CustomTheme.Lock.Error">口令不正确，请重新输入。</sys:String>
+
 </ResourceDictionary>

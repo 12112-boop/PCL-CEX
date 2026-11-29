@@ -136,7 +136,7 @@ public static class ModModPatch
 
     private const string ModrinthApi = "https://api.modrinth.com/v2";
     private const string CurseForgeApi = "https://api.curseforge.com";
-    private const string UserAgent = "PCL-CE/ModPatch (contact: PCL-Community)";
+    private const string UserAgent = "PCL-CEX/ModPatch (contact: XUXIXI)";
 
     /// <summary>
     /// Minecraft 在 CurseForge 上的游戏 ID。

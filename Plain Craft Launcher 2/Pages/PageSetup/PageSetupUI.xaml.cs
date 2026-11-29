@@ -164,6 +164,9 @@ public partial class PageSetupUI
             CheckHiddenFunctionSelect.Checked = uiHidden.FunctionSelect;
             CheckHiddenFunctionModUpdate.Checked = uiHidden.FunctionModUpdate;
             CheckHiddenFunctionHidden.Checked = uiHidden.FunctionHidden;
+
+            // 自定义主题配色
+            ReloadCustomTheme();
         }
         catch (NullReferenceException ex)
         {

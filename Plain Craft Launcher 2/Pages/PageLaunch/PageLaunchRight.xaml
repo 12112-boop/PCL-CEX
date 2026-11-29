@@ -6,22 +6,26 @@
         <local:MyScrollViewer VerticalScrollBarVisibility="Auto" HorizontalScrollBarVisibility="Disabled" x:Name="PanBack">
             <StackPanel Name="PanMain" Margin="25,25,25,10" Grid.IsSharedSizeScope="True">
                 <StackPanel x:Name="PanCustom" />
-                <local:MyCard Margin="0,0,0,15" Title="{DynamicResource Launch.Right.CommunityHint.Title}" x:Name="PanHint">
-                    <local:MyIconButton LogoScale="1.1"
-                                        SvgIcon="lucide/x"
-                                        Height="20" Width="20" Margin="10" HorizontalAlignment="Right" VerticalAlignment="Top"
-                                        x:Name="BtnHintClose"
-                                        Click="BtnHintClose_Click" />
-                    <StackPanel Margin="25,38,23,15">
-                        <TextBlock x:Name="LabHint1" TextWrapping="Wrap" Margin="0,0,0,2" FontSize="13.5" />
-                        <TextBlock x:Name="LabHint2" TextWrapping="Wrap" Margin="0,0,0,2" FontSize="13.5" />
-                    </StackPanel>
-                </local:MyCard>
                 <local:MyCard Margin="0,0,0,15" Title="{DynamicResource Launch.Right.Log.Title}" x:Name="PanLog">
                     <TextBlock x:Name="LabLog" Margin="20,38,20,18" TextTrimming="None" TextWrapping="Wrap" />
                 </local:MyCard>
             </StackPanel>
         </local:MyScrollViewer>
+
+        <!-- 社区提示卡：悬浮在启动页左下角，ZIndex 最高 -->
+        <local:MyCard Margin="18,0,0,18" Title="{DynamicResource Launch.Right.CommunityHint.Title}" x:Name="PanHint"
+                      HorizontalAlignment="Left" VerticalAlignment="Bottom"
+                      Width="340" Panel.ZIndex="30">
+            <local:MyIconButton LogoScale="1.1"
+                                SvgIcon="lucide/x"
+                                Height="20" Width="20" Margin="10" HorizontalAlignment="Right" VerticalAlignment="Top"
+                                x:Name="BtnHintClose"
+                                Click="BtnHintClose_Click" />
+            <StackPanel Margin="25,38,23,15">
+                <TextBlock x:Name="LabHint1" TextWrapping="Wrap" Margin="0,0,0,2" FontSize="13.5" />
+                <TextBlock x:Name="LabHint2" TextWrapping="Wrap" Margin="0,0,0,2" FontSize="13.5" />
+            </StackPanel>
+        </local:MyCard>
 
         <!-- 公告栏：悬浮在启动页右上角 -->
         <local:MyCard x:Name="PanAnnouncement"

@@ -1,0 +1,34 @@
+<Window x:Class="PCL.WindowSplash"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        Width="360" Height="360"
+        WindowStyle="None" AllowsTransparency="True" Background="Transparent"
+        ResizeMode="NoResize" ShowInTaskbar="False" Topmost="True"
+        WindowStartupLocation="CenterScreen"
+        UseLayoutRounding="True" SnapsToDevicePixels="True">
+    <Grid x:Name="PanRoot" Opacity="0">
+        <Grid.RenderTransform>
+            <ScaleTransform x:Name="ScaleRoot" ScaleX="0.82" ScaleY="0.82" CenterX="180" CenterY="180" />
+        </Grid.RenderTransform>
+
+        <!-- 柔光背景 -->
+        <Ellipse Width="330" Height="330" HorizontalAlignment="Center" VerticalAlignment="Center">
+            <Ellipse.Fill>
+                <RadialGradientBrush>
+                    <GradientStop Color="#332E7BFF" Offset="0" />
+                    <GradientStop Color="#00000000" Offset="1" />
+                </RadialGradientBrush>
+            </Ellipse.Fill>
+        </Ellipse>
+
+        <!-- 图标 -->
+        <Image x:Name="ImgLogo" Width="150" Height="150"
+               HorizontalAlignment="Center" VerticalAlignment="Center"
+               RenderOptions.BitmapScalingMode="HighQuality" />
+
+        <!-- 光晕环 -->
+        <Ellipse x:Name="RingGlow" Width="150" Height="150"
+                 HorizontalAlignment="Center" VerticalAlignment="Center"
+                 Stroke="#882E7BFF" StrokeThickness="2" Opacity="0" />
+    </Grid>
+</Window>

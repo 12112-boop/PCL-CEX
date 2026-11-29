@@ -143,6 +143,12 @@ public class UpdatesGitHubReleaseModel : IUpdateSource
         var versionName = NormalizeTag(tag);
         var body = json["body"]?.ToString() ?? "";
 
+        // 从 release body 中提取 VersionCode（格式：VersionCode: 533）
+        var versionCode = 0;
+        var versionCodeMatch = System.Text.RegularExpressions.Regex.Match(body, @"VersionCode:\s*(\d+)");
+        if (versionCodeMatch.Success && int.TryParse(versionCodeMatch.Groups[1].Value, out var parsedCode))
+            versionCode = parsedCode;
+
         var exeAsset = json["assets"]?.AsArray()
             .FirstOrDefault(asset =>
             {
@@ -159,7 +165,7 @@ public class UpdatesGitHubReleaseModel : IUpdateSource
         {
             Source = SourceName,
             VersionName = versionName,
-            VersionCode = 0,
+            VersionCode = versionCode,
             Changelog = body,
             Sha256 = sha256,
             DownloadUrl = downloadUrl

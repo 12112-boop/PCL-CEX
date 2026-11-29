@@ -81,6 +81,9 @@
     <sys:String x:Key="Common.Action.Forward">Forward</sys:String>
     <sys:String x:Key="Skin.Library.OpenBrowser">Open in Browser</sys:String>
     <sys:String x:Key="Skin.Library.OpenHint">The embedded browser uses an older engine that LittleSkin may reject. Click "Open in Browser" to browse the skin library and download skins with your default browser (Chrome/Edge/Firefox), then import and apply them in "My Skins".</sys:String>
+    <sys:String x:Key="Skin.Library.SourceLabel">Skin Source</sys:String>
+    <sys:String x:Key="Skin.Library.Source.LittleSkin">LittleSkin (littleskin.cn)</sys:String>
+    <sys:String x:Key="Skin.Library.Source.Cub">CUB Skins (cub.mc12.top)</sys:String>
     <sys:String x:Key="Skin.Library.WebViewError">WebView2 initialisation failed: {0}. Please open LittleSkin in your default browser instead.</sys:String>
     <sys:String x:Key="Common.Action.Reset">Reset</sys:String>
     <sys:String x:Key="Common.Action.Search">Search</sys:String>
@@ -2509,6 +2512,9 @@
     <sys:String x:Key="Setup.About.SourceCode">Source code</sys:String>
     <sys:String x:Key="Setup.About.SponsorOriginalAuthor">Sponsor original author</sys:String>
     <sys:String x:Key="Setup.About.Title">About</sys:String>
+    <sys:String x:Key="Setup.About.Xuxixi.Info">The development organisation of PCL-CEX!</sys:String>
+    <sys:String x:Key="Setup.About.Xuxixi.Name">XUXIXI</sys:String>
+    <sys:String x:Key="Setup.About.Xuxixi.GitHubHome">GitHub page</sys:String>
     <sys:String x:Key="Setup.About.UpstreamLegal.CopyrightText">Copyright © 龙腾猫跃 2016. All Rights Reserved.&#xD;Computer Software Copyright Registration No.: 2020SR0875133&#xD;Report violations to: hexdragon@vip.qq.com&#xD;NOT AN OFFICIAL MINECRAFT PRODUCT. NOT APPROVED BY OR ASSOCIATED WITH MOJANG OR MICROSOFT.</sys:String>
     <sys:String x:Key="Setup.About.UpstreamLegal.OpenSource">Source code</sys:String>
     <sys:String x:Key="Setup.About.UpstreamLegal.PrivacyText">The User Agent of this software includes the launcher version number to count the number of users on each version.&#xD;Other than this, this software will not upload any other information to the developers.</sys:String>
@@ -2549,7 +2555,7 @@
 
     <sys:String x:Key="Setup.About.Legal.CommunityLobbyPrivacy">Community lobby privacy policy</sys:String>
     <sys:String x:Key="Setup.About.Legal.CommunitySource">PCL-CEX source code</sys:String>
-    <sys:String x:Key="Setup.About.Legal.CopyrightText">Copyright © PCL Community &amp; LTCat (龙腾猫跃) 2026.&#xD;NOT AN OFFICIAL MINECRAFT PRODUCT. NOT APPROVED BY OR ASSOCIATED WITH MOJANG OR MICROSOFT.</sys:String>
+    <sys:String x:Key="Setup.About.Legal.CopyrightText">Copyright © XUXIXI &amp; LTCat (龙腾猫跃) 2026.&#xD;NOT AN OFFICIAL MINECRAFT PRODUCT. NOT APPROVED BY OR ASSOCIATED WITH MOJANG OR MICROSOFT.</sys:String>
     <sys:String x:Key="Setup.About.Legal.NatayarkTerms">Natayark OpenID ToS</sys:String>
     <sys:String x:Key="Setup.About.Legal.OtherInfo">Other information</sys:String>
     <sys:String x:Key="Setup.About.Legal.PrivacyNotice">Privacy statement</sys:String>
@@ -3213,13 +3219,6 @@
 <sys:String x:Key="Setup.Ui.Animation.Speed">Animation speed</sys:String>
 <sys:String x:Key="Setup.Ui.Animation.Speed.ToolTip">Adjust the playback speed of interface animations. Drag to the far left to disable animations completely.</sys:String>
 <sys:String x:Key="Setup.Ui.Animation.Off">Disabled</sys:String>
-<!-- Setup.Ui.CustomTheme -->
-<sys:String x:Key="Setup.Ui.CustomTheme.Enable">Enable custom theme colours</sys:String>
-<sys:String x:Key="Setup.Ui.CustomTheme.Enable.ToolTip">Freely set the hue, saturation and lightness of the theme colour without being limited to the presets.&#xA;Once enabled, both light and dark preset colours are overridden by the custom colour.</sys:String>
-<sys:String x:Key="Setup.Ui.CustomTheme.Hue">Hue</sys:String>
-<sys:String x:Key="Setup.Ui.CustomTheme.Saturation">Saturation</sys:String>
-<sys:String x:Key="Setup.Ui.CustomTheme.Lightness">Lightness</sys:String>
-<sys:String x:Key="Setup.Ui.CustomTheme.Delta">Background gradient</sys:String>
 <!-- Setup.Ui.SecondWindow -->
 <sys:String x:Key="Setup.Ui.SecondWindow.Title">Second window</sys:String>
 <sys:String x:Key="Setup.Ui.SecondWindow.TitleCurrent">Second window (current)</sys:String>
@@ -3669,7 +3668,7 @@
     <sys:String x:Key="Update.Action">Update</sys:String>
     <sys:String x:Key="Update.Available">A new launcher version is available ({0} -&gt; {1})&#xA;Update now?</sys:String>
     <sys:String x:Key="Update.Check.Failed">Unable to get latest version information. Please check your network connection.</sys:String>
-    <sys:String x:Key="Update.CommunityNotice.Body">You are using PCL-CEX from PCL-Community. Please DO NOT report issues to the original repository!&#xA;PCL-Community and its members are not affiliated with LTCat (龙腾猫跃), and do not guarantee your usage.&#xA;&#xA;If you downloaded PCL-CEX by mistake, we recommend using the original PCL instead.&#xA;If you downloaded PCL-CEX by mistake, we recommend using the original PCL instead.&#xA;If you downloaded PCL-CEX by mistake, we recommend using the original PCL instead.&#xA;&#xA;Differences from the original version:&#xA;- Themes: only some fixed blue themes; no plans to add new themes.&#xA;- Toolbox: some content from the original version is missing (Echo Cave, Don't Click).&#xA;&#xA;This message will be shown once after a launcher update.</sys:String>
+    <sys:String x:Key="Update.CommunityNotice.Body">You are using PCL-CEX from XUXIXI. Please DO NOT report issues to the original repository!&#xA;XUXIXI and its members are not affiliated with LTCat (龙腾猫跃), and do not guarantee your usage.&#xA;&#xA;If you downloaded PCL-CEX by mistake, we recommend using the original PCL instead.&#xA;If you downloaded PCL-CEX by mistake, we recommend using the original PCL instead.&#xA;If you downloaded PCL-CEX by mistake, we recommend using the original PCL instead.&#xA;&#xA;Differences from the original version:&#xA;- Themes: only some fixed blue themes; no plans to add new themes.&#xA;- Toolbox: some content from the original version is missing (Echo Cave, Don't Click).&#xA;&#xA;This message will be shown once after a launcher update.</sys:String>
     <sys:String x:Key="Update.CommunityNotice.Confirm">I understand</sys:String>
     <sys:String x:Key="Update.CommunityNotice.Title">PCL-CEX notice</sys:String>
     <sys:String x:Key="Update.Error.FetchFailed">Failed to get launcher update. Please check your network connection.</sys:String>
@@ -3678,7 +3677,7 @@
     <sys:String x:Key="Update.Error.Sha256Mismatch">Update file SHA256 mismatch. Expected: {0}, actual: {1}</sys:String>
     <sys:String x:Key="Update.Error.UnableToGetUpdate">Unable to get update information</sys:String>
     <sys:String x:Key="Update.Error.UpdateBlocked">Update failed</sys:String>
-    <sys:String x:Key="Update.Error.UpdateBlockedMessage">PCL-CEX cannot update because it was blocked by Windows Security or does not have sufficient permissions.&#xA;Please add the PCL-CEX folder to the exclusion list, or manually replace the current file with {0}PCL\Plain Craft Launcher Community Edition.exe!</sys:String>
+    <sys:String x:Key="Update.Error.UpdateBlockedMessage">PCL-CEX cannot update because it was blocked by Windows Security or does not have sufficient permissions.&#xA;Please add the PCL-CEX folder to the exclusion list, or manually replace the current file with {0}PCL\Plain Craft Launcher CEX.exe!</sys:String>
     <sys:String x:Key="Update.Service.PclCe">PCL-CEX service</sys:String>
     <sys:String x:Key="Update.Title">Launcher update</sys:String>
 
@@ -3728,5 +3727,25 @@
     <sys:String x:Key="Watcher.Start">Started Minecraft log monitoring</sys:String>
     <sys:String x:Key="Watcher.WindowLoaded">Minecraft window loaded: {0} ({1})</sys:String>
     <sys:String x:Key="Watcher.WindowMaximized">Minecraft window maximised: {0}</sys:String>
+
+    <!-- Setup.Ui.CustomTheme -->
+    <sys:String x:Key="Setup.Ui.CustomTheme.Title">Custom theme colours</sys:String>
+    <sys:String x:Key="Setup.Ui.CustomTheme.Enable">Enable custom colours</sys:String>
+    <sys:String x:Key="Setup.Ui.CustomTheme.Enable.ToolTip">Freely adjust hue, saturation, lightness and background gradient, overriding preset themes</sys:String>
+    <sys:String x:Key="Setup.Ui.CustomTheme.Preview">Live preview</sys:String>
+    <sys:String x:Key="Setup.Ui.CustomTheme.PreviewButton">Launch Game</sys:String>
+    <sys:String x:Key="Setup.Ui.CustomTheme.Hue">Hue</sys:String>
+    <sys:String x:Key="Setup.Ui.CustomTheme.Saturation">Saturation</sys:String>
+    <sys:String x:Key="Setup.Ui.CustomTheme.Lightness">Lightness</sys:String>
+    <sys:String x:Key="Setup.Ui.CustomTheme.Delta">Background gradient</sys:String>
+    <sys:String x:Key="Setup.Ui.CustomTheme.Presets">Quick presets</sys:String>
+    <sys:String x:Key="Setup.Ui.CustomTheme.Reset">Reset to defaults</sys:String>
+
+    <!-- Setup.Ui.CustomTheme.Lock -->
+    <sys:String x:Key="Setup.Ui.CustomTheme.Lock.Title">Locked feature</sys:String>
+    <sys:String x:Key="Setup.Ui.CustomTheme.Lock.Desc">Custom theme colours require a passcode to unlock. The passcode is distributed by the launcher provider; once entered correctly, this feature stays unlocked.</sys:String>
+    <sys:String x:Key="Setup.Ui.CustomTheme.Lock.Placeholder">Enter passcode…</sys:String>
+    <sys:String x:Key="Setup.Ui.CustomTheme.Lock.Unlock">Unlock</sys:String>
+    <sys:String x:Key="Setup.Ui.CustomTheme.Lock.Error">Incorrect passcode. Please try again.</sys:String>
 
 </ResourceDictionary>

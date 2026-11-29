@@ -67,11 +67,12 @@ public partial class Application
                 new FrameworkPropertyMetadata(100));
             Tooltip.Enable();
 
-            // 设置初始窗口
+            // 设置初始窗口（带动画的自定义启动画面）
             if (Config.Preference.ShowStartupLogo)
             {
-                ModMain.frmStart = new SplashScreen(@"Images\icon.ico");
-                ModMain.frmStart.Show(false, true);
+                var splash = new WindowSplash(@"Images\icon.png");
+                ModMain.frmStart = splash;
+                splash.Show();
             }
 
             // 设置初始化

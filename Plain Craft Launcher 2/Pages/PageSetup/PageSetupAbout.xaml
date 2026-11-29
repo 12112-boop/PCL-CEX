@@ -24,6 +24,7 @@
                         <RowDefinition Height="45" />
                         <RowDefinition Height="45" />
                         <RowDefinition Height="45" />
+                        <RowDefinition Height="45" />
                     </Grid.RowDefinitions>
                     <Grid.ColumnDefinitions>
                         <ColumnDefinition Width="40" />
@@ -41,12 +42,19 @@
                         Grid.Row="1"
                         Grid.Column="1"
                         Margin="-5,0,15,0"
+                        Info="{DynamicResource Setup.About.Xuxixi.Info}"
+                        IsHitTestVisible="False"
+                        Title="{DynamicResource Setup.About.Xuxixi.Name}" />
+                    <local:MyListItem
+                        Grid.Row="2"
+                        Grid.Column="1"
+                        Margin="-5,0,15,0"
                         Info="{DynamicResource Setup.About.Community.Info}"
                         IsHitTestVisible="False"
                         Title="{DynamicResource Setup.About.Community.Name}" />
                     <local:MyListItem
                         x:Name="ItemAboutPcl"
-                        Grid.Row="2"
+                        Grid.Row="3"
                         Grid.Column="1"
                         Margin="-5,0,15,0"
                         Info="{DynamicResource Setup.About.Version.Info}"
@@ -54,7 +62,7 @@
                         Title="{Binding Name}" />
                     <Image
                         x:Name="ImgPCLLogo"
-                        Grid.Row="2"
+                        Grid.Row="3"
                         Margin="3" MouseLeftButtonDown="ImgPCLLogo_Click"
                         Source="/Plain Craft Launcher 2;component/Images/Heads/Logo-CE.png">
                         <Image.Clip>
@@ -76,8 +84,20 @@
                         </Image.Clip>
                     </Image>
                     <Image
+                        x:Name="ImgXuxixi"
+                        Grid.Row="1"
+                        Margin="3"
+                        Source="/Plain Craft Launcher 2;component/Images/Heads/Logo-CE.png">
+                        <Image.Clip>
+                            <EllipseGeometry
+                                Center="17 17"
+                                RadiusX="17"
+                                RadiusY="17" />
+                        </Image.Clip>
+                    </Image>
+                    <Image
                         x:Name="ImgPCLCommunity"
-                        Grid.Row="1"  MouseLeftButtonDown="ImgPCLCommunity_Click"
+                        Grid.Row="2"  MouseLeftButtonDown="ImgPCLCommunity_Click"
                         Margin="3"
                         Source="/Plain Craft Launcher 2;component/Images/Heads/PCL-Community.png" />
                     <local:MyButton
@@ -91,14 +111,14 @@
                         Grid.Row="1"
                         Grid.Column="2"
                         Height="35"
-                        local:CustomEventService.EventData="https://github.com/PCL-Community"
+                        local:CustomEventService.EventData="https://github.com/XUXIXI"
                         local:CustomEventService.EventType="OpenUrl"
-                        Text="{DynamicResource Setup.About.GitHubHome}" />
+                        Text="{DynamicResource Setup.About.Xuxixi.GitHubHome}" />
                     <local:MyButton
                         Grid.Row="2"
                         Grid.Column="2"
                         Height="35"
-                        local:CustomEventService.EventData="https://github.com/PCL-Community/PCL2-CE"
+                        local:CustomEventService.EventData="https://github.com/XUXIXI/PCL2-CE"
                         local:CustomEventService.EventType="OpenUrl"
                         Text="{DynamicResource Setup.About.SourceCode}" />
                 </Grid>
@@ -336,7 +356,7 @@
                     <local:MyTextButton
                         Grid.Row="2"
                         HorizontalAlignment="Center"
-                        local:CustomEventService.EventData="https://github.com/PCL-Community/PCL2-CE/graphs/contributors"
+                        local:CustomEventService.EventData="https://github.com/XUXIXI/PCL2-CE/graphs/contributors"
                         local:CustomEventService.EventType="OpenUrl"
                         Text="{DynamicResource Setup.About.Contributors.ViewMore}" />
                 </Grid>
@@ -375,7 +395,7 @@
                         <local:MyButton
                             Margin="0,0,20,0"
                             ColorType="Highlight"
-                            local:CustomEventService.EventData="https://github.com/PCL-Community/PCL2-CE"
+                            local:CustomEventService.EventData="https://github.com/XUXIXI/PCL2-CE"
                             local:CustomEventService.EventType="OpenUrl"
                             Padding="13,0"
                             Text="{DynamicResource Setup.About.Legal.CommunitySource}" />
